@@ -1,0 +1,20 @@
+# Configuracion de Weather API
+weatherapi.key=***************
+weatherapi.url=***************
+weatherapi.location=***************
+
+# Configuracion de Spring Mail
+spring.mail.host=***************
+spring.mail.port=***************
+spring.mail.username=***************
+spring.mail.password=***************
+spring.mail.properties.mail.smtp.auth=***************
+spring.mail.properties.mail.smtp.starttls.enable=***************
+
+# Spring Boot Console Configuration(Esto fue implementado para que no molesten los logs de spring boot)
+spring.main.banner-mode=***************
+logging.level.root=***************
+
+# Configuracion del cron (milisegundos)
+cron.clima.registrar=***************
+cron.clima.procesar_alertas=***************
